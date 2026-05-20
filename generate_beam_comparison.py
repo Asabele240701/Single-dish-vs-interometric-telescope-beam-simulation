@@ -241,7 +241,7 @@ fig.text(0.5, 0.995,
          ha="center", va="top", fontsize=11.5, fontweight="bold")
 
 # ── Save ───────────────────────────────────────────────────────────────────────
-out = "/mnt/user-data/outputs/single_dish_vs_interferometer_beams.png"
+out = "/home/asabele/Downloads/single_dish_vs_interferometer_beams.png"
 fig.savefig(out, dpi=200, bbox_inches="tight", facecolor="white")
 print(f"Saved → {out}")
 plt.close()
